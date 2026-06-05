@@ -1,0 +1,479 @@
+/* Загальні стилі */
+* {
+    box-sizing: border-box; /* в ширину width та висоту height елемента враховуються рамки border та відступи padding */
+}
+
+.app {
+    font-family: Verdana,Geneva,sans-serif; 
+	position:relative;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Модальне вікно */
+.modal-wrapper{
+     position: fixed;
+	 top: 0;
+     bottom: 0;
+     left: 0;
+     right: 0;
+     background-color: green;
+     opacity: 90%;
+     
+	 /* центрування */
+     display: none;
+	 justify-content: center;
+    align-items: center;
+	
+}
+
+.modal {
+	z-index:100;
+   background-color:white;
+}
+
+.min-header {
+   background-color: yellow;
+   display:flex;
+    justify-content: flex-end;
+}
+
+form {
+	padding: 20px;
+}
+		
+.buy {
+	background: linear-gradient(green,yellow,blue,red,lime);
+	font-family:Impact;	
+}		
+		
+		
+		
+		
+		
+
+
+
+
+/* Секція1.Хедер */
+
+/* Меню */
+.fixed-menu {
+	display: flex;
+    justify-content: space-between;
+    align-items: center;
+	width: 100%;
+    height: 120px;
+    background: rgba(146, 145, 140, 0.7); /* прозорий сірий фон меню */
+    position: fixed; /* меню зафіксоване зверху завжди */
+    top: 0;
+    z-index: 5;
+}
+
+.menu {
+    color: royalBlue;
+    font-size: 13px;
+	font-weight: bold;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+	margin-right:25px;
+}
+
+.menu-li {
+    margin-left: 22px;
+    position: relative;
+    padding-top: 54px;
+    padding-bottom: 53px;
+}
+
+.menu-li:hover {
+    color: yellow;
+	border-bottom: 1px solid yellow;
+}
+
+
+/* Логотип */
+.logo {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+	margin-left:25px;
+}
+
+.logo-text {
+    color: white;
+    font-size: 32px;
+}
+
+.logo-text .highlight {
+    font-weight: bold;
+}
+
+.highlight {
+    color: royalBlue;
+}
+
+/* Баннер */
+.banner {
+    background-image: url("../img/bg/1.webp");
+    background-size:cover;
+	height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+ 
+.banner-header {
+    color: Blue;
+    font-size: 35px;
+    font-weight: bold;
+	margin-top: 200px;
+}
+
+.banner-subheader {
+    color: white;
+    font-size: 80px;
+    font-weight: bold;
+    margin-top: 40px;
+	margin-bottom: 40px;
+    text-transform: uppercase; /* всі літери великі */
+	background-color:Blue;
+	font-family:Impact;
+}
+
+.banner-description {
+    color: white;
+    font-size: 34px;
+    margin-bottom: 140px;
+	background-color:Blue;
+	font-family:Impact
+	
+}
+
+/* кнопка відкриття модалки */
+.open-modal {
+	display: block;
+    font-family: Verdana,Geneva,sans-serif; 
+    text-transform: uppercase;
+	padding: 22px;
+    color: white;
+    background-color: royalBlue;
+    font-size: 13px;
+    font-weight: bold;
+    border: none;
+    border-top: 3px solid white;
+    border-radius: 6px;
+    cursor: pointer;
+	margin-bottom:40px;
+}
+
+.open-modal:hover {
+    background-color: blue;
+}
+
+
+/* Заголовки секцій */
+.title {
+    color: dimgray;
+    font-size: 34px;
+    text-align: center;
+    margin-top: 80px;
+    margin-bottom: 40px;
+}
+
+/* Секція2.Наші тури */
+.news-section {
+	background-color: white;
+	padding-bottom: 40px;
+}
+
+.news-cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+	align-items: center;
+	width: 980px;
+	margin: 0 auto;
+}
+
+.media {
+    position: relative;
+    margin-bottom: 46px;
+	max-width:200px; /* ширина картинок Наші Тури - можна змінити на свою */
+}
+
+.news-img {
+	width: 100%;
+}
+
+.date {
+    background-color: darkslategray;
+    color: white;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    width: 68px;
+    height: 68px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.day { 
+    font-size: 16px;
+}
+
+.money{ 
+    font-size: 16px;
+}
+
+.news-name-wrapper{
+    background-color: aliceblue;
+    border: 1px solid gainsboro;
+    padding: 14px;
+    margin-top: -2px;
+}
+
+.news-name{ 
+    color: gray;
+    font-weight: bold;
+    padding-bottom:12px;
+    font-size: 12px;
+}
+
+.media:hover .date {
+    background-color: royalBlue;
+}
+
+.media:hover .news-name {
+    color:royalBlue;
+}
+
+
+
+/* Секція3.Замовити тур	*/
+
+.anons-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.83), rgba(0, 0, 0, 0.83)), url("../img/bg/bg2.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: top;
+	padding-top: 120px;
+	padding-bottom: 100px;
+}
+
+.anons-header { 
+    font-size: 32px;
+    color: royalBlue;
+    font-weight: bold;
+	text-align: center;
+    margin-bottom: 30px;
+}
+
+.anons-description {
+    color: lightgray; 
+    font-size: 16px;
+	text-align: center;
+}
+
+
+/* Секція4.Таби */
+
+.tabs-section {
+    background-color: white;
+    padding-bottom: 100px;
+}
+.main {
+	width: 800px;
+	border: 3px solid blue;
+	margin-left: auto;
+		margin-right: auto;
+}
+
+.tabs {
+	display: flex;/*в рядок*/
+}
+ 
+ 
+	
+	
+.tab {
+	width: 200px;
+	height: 50px;
+	background-color: gray;
+	font-size: 20px;
+	
+	display:flex;
+	justify-content: center;
+	align-items: center;
+}
+	
+	.tab:hover {
+		background-color: green;
+	}
+		
+.active {
+	background-color:lavender;
+}
+	
+.content {
+	display: flex;
+    padding: 5px;
+}
+	
+.text {
+	font-family: Verdana;
+}
+
+
+
+/* Секція5.Слайдер */
+
+
+
+
+
+
+/* Футер */
+
+.footer-section {
+    height: 106px;
+    background-color: darkslategray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-text{ 
+    font-size: 14px;
+    font-weight: 200;
+    color: silver;
+}
+
+.footer-text span::after {
+    content: '';
+    height: 14px;
+    border-left: 2px solid rgba(119, 119, 119, 0.73);
+    margin: 4px;
+}
+.colboca{
+letter-spacing:5px;
+font-size:25px;
+text-align: center;
+padding-bottom:20px;
+padding-top:20px;
+}
+.text{
+margin-left:15px;	
+font-family:Comic Sans MS;
+}
+
+
+
+.section-slides {
+	background-color: gray;
+	padding-bottom:10px;
+	padding-top:10px;
+	width: 600px;
+	margin-left: auto;
+	margin-right: auto;
+	position: relative;
+}
+
+.slide1 {
+	width: 600px;
+	height: 400px;
+	background-image: url(../img/bg/555.jpg);
+	background-size: cover;
+}
+
+.slide2 {
+	width: 600px;
+	height: 400px;
+	background-image: url(../img/bg/989.jpg);
+	background-size: cover;
+}
+
+.slide3 {
+	width: 600px;
+	height: 400px;
+	background-image: url(../img/bg/777.jpg);
+	background-size: cover;
+}
+
+.slide4 {
+	width: 600px;
+	height: 400px;
+	background-image: url(../img/bg/7766.jpg);
+	background-size: cover;
+}
+
+.bykvu {
+	background-color: white;
+	opacity: 70%;
+	font-size: 18px;
+	text-align: center;
+	padding: 10px;
+	font-family: Comic Sans MS; 
+    /* Verdana Impact cursive */
+}
+
+.dot {
+	width : 16px;
+	height: 16px;
+	background-color : blue;
+	margin: 10px;
+	border-radius: 50%;
+}
+	
+.dot:hover {
+	background-color: green;
+}
+
+.dot.active {
+	background-color: green;
+}
+
+.dots {
+	display: flex; /*в рядках*/
+	justify-content:center;
+}
+
+.nextSlider {
+	font-size:100px;
+	color: green;
+	position: absolute;
+	top: 200px;
+	left: 650px;
+	
+}	
+
+.prevSlider {
+	font-size:100px;
+	color: green;
+	position: absolute;
+	top: 200px;
+	right: 650px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
